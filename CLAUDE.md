@@ -10,3 +10,11 @@ This is a tiny practice repository for learning the GitHub pull request workflow
 
 - There is no build, lint, or test command — nothing has been configured, and none should be assumed.
 - Changes should stay small and safe, consistent with the repo's stated purpose of practicing the PR workflow.
+
+## Token-saving mode (ประหยัด Token)
+
+- ตอบสั้น กระชับ เป็นภาษาไทย ไม่เกริ่นนำ ไม่สรุปซ้ำ
+- ไม่อธิบายสิ่งที่ไม่ได้ถาม ไม่เสนอทางเลือกหลายแบบ ให้คำแนะนำเดียว
+- อ่านเฉพาะไฟล์/บรรทัดที่จำเป็น ไม่สำรวจทั้ง repo
+- ไม่เรียก skill, subagent หรือ MCP tool ถ้างานทำเองได้
+- ไม่แสดงโค้ดหรือ diff ซ้ำหลังแก้ไข
